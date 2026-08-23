@@ -1,0 +1,18 @@
+.gitkeep
+
+# python
+.venv
+__pycache__
+
+# Data
+data/
+
+# results
+results/
+
+# figs / plots
+figures/
+plots/
+
+# logs
+logs/

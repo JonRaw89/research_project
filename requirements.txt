@@ -1,0 +1,15 @@
+# Note for running on viking:
+# 
+# torch and torch_geometric are installed first:
+#   torch==2.0.0
+#   torch_geometric==2.3.0
+#
+#  after then can install requirements
+
+
+wntr==0.5.0
+pandas
+numpy<2
+scikit-learn
+pyyaml
+tqdm
